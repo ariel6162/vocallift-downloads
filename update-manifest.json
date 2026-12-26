@@ -1,10 +1,12 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "releaseTitle": "VocalLift 1.0.0",
-  "releaseNotes": "First signed Android release. Mix singing and guitar or accompaniment in gallery videos and apply optional light pitch correction to the isolated voice.",
-  "apkUrl": "https://github.com/ariel6162/vocallift-downloads/releases/download/v1.0.0/VocalLift-v1.0.0.apk",
-  "apkFileName": "VocalLift-v1.0.0.apk",
-  "sha256": "c8f31cb132fca28bfb2f6457a379e0bea6ee0d88d5544e5c754b086d1697d320",
-  "minAndroidSdk": 26
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "releaseTitle": "VocalLift v1.1.0",
+  "releaseNotes": "תיקון קריסה בהקלטות מעל 19 שניות: עיבוד בזרימה מהדיסק עם זיכרון קבוע, בלי תלות באורך ההקלטה. אפקטים חדשים לקול המבודד (טבעי / חם / מרגש / במה) עם סליידר עוצמה, ואוטו־טיון עם בחירת סולם וטוניקה, עוצמה ומהירות תיקון. שימו לב: הגרסה חתומה במפתח חדש, לכן נדרשת הסרה חד־פעמית של הגרסה הישנה והתקנה מחדש מהחנות.",
+  "apkUrl": "https://github.com/ariel6162/vocallift-downloads/releases/download/v1.1.0/vocallift-v1.1.0.apk",
+  "apkFileName": "vocallift-v1.1.0.apk",
+  "minAndroidSdk": 26,
+  "sha256": "fc79ee90464c7e42f7ee20f34e93a51cd4ee02b09f33e0fe43f1105ffb51dfa9",
+  "size": 181522010,
+  "publishedAt": "2026-12-26T15:44:21Z"
 }
